@@ -1,8 +1,7 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
-|---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Name:** | EVANGELINE SOPHIYA PM  | **Reg. No.:** | 212225040086 |
+
 
 ---
 
@@ -54,13 +53,15 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
-*[ Insert the KVL circuit diagram here ]*
+<img width="988" height="567" alt="image" src="https://github.com/user-attachments/assets/38b556e4-1f95-4e66-8956-2315c6d6c7d6" />
+
 
 **Figure 1:** KVL verification circuit
 
 ### B. KCL circuit diagram
 
-*[ Insert the KCL circuit diagram here ]*
+<img width="634" height="646" alt="image" src="https://github.com/user-attachments/assets/f20183c8-f837-4216-9123-28d48b6b757b" />
+
 
 **Figure 2:** KCL verification circuit
 
@@ -70,13 +71,15 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL simulation
 
-*[ Paste the Proteus KVL simulation screenshot here ]*
+<img width="1346" height="632" alt="image" src="https://github.com/user-attachments/assets/e170e1be-3fe1-4cec-8d4a-b3c1b3359ed6" />
+
 
 **Figure 3:** Proteus simulation of KVL circuit
 
 ### B. KCL simulation
 
-*[ Paste the Proteus KCL simulation screenshot here ]*
+<img width="1279" height="654" alt="image" src="https://github.com/user-attachments/assets/7985ccbe-7c7e-43e4-ba4d-a3108bee9583" />
+
 
 **Figure 4:** Proteus simulation of KCL circuit
 
@@ -86,14 +89,14 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 | S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |  |  |  | | |
-| Practical | | | | | |
+| Theoritical |100 |16.68  |2708  |555.6 |100.05 |
+| Practical | 100|16.7|27.8 |55.6 |100.1 |
 
 ### B. KCL – Current measurements
 
-| S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
+| S. No. | Supply voltage Vs (V) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical | | | | | | |
+| Theoritical |  | | | |
 | Practical | | | | | | |
 
 ## CALCULATIONS
